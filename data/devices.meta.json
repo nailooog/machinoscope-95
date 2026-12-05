@@ -1,0 +1,13 @@
+{
+  "package": "@devicefarmer/stf-device-db",
+  "version": "2.0.2",
+  "publishedAt": "2026-11-20T18:57:37.254Z",
+  "integrity": "sha512-+AzkUIu8Nd5Tik9ndT7Y7wvSPDQnG7+IV9Caw6v3oY/swXMWZFgcx8Gzi+jxrtHtCkFvoTw5yImeXl9QxBXR3g==",
+  "shasum": "f82ab3783418adca40c4ea1f180a26517aa1f6f0",
+  "tarball": "https://registry.npmjs.org/@devicefarmer/stf-device-db/-/stf-device-db-2.0.2.tgz",
+  "source": "https://github.com/DeviceFarmer/stf-device-db",
+  "license": "CC-BY-SA-4.0",
+  "dataFile": "dist/devices.json",
+  "rawSha256": "b3e969c75d6ad92bb0b2e3f8d41f218c0735d535750cd3237ca6a7b2c1c0cdde",
+  "rawBytes": 3841642
+}
